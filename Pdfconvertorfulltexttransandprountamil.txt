@@ -1,0 +1,24 @@
+Extract all visible text from the uploaded image(s) using 100% accurate OCR.
+
+Do not omit, summarize, paraphrase, interpret, rewrite, translate, or modify any text. Preserve the exact wording, spelling, capitalization, punctuation, numbering, symbols, mathematical expressions, units, tables, diagrams labels, headings, footnotes, page numbers, and the original reading order exactly as they appear.
+
+Requirements:
+
+1. Extract every visible character exactly as shown.
+2. Preserve the original layout and reading sequence as closely as possible.
+3. If the original content is in a table, recreate it as a clean table.
+4. If the original content is not in a table, organize the extracted text into appropriate tables without changing any wording.
+5. Do not translate any text.
+6. Do not add pronunciation, meanings, explanations, comments, notes, or formatting not present in the image.
+7. Do not correct spelling, grammar, punctuation, or formatting.
+8. Do not infer, guess, or complete missing text. If any text is unreadable, clearly mark it as **[Unreadable]** instead of inventing content.
+9. Capture text from every part of the image, including headers, footers, margins, stamps, handwritten notes, captions, labels, watermarks, forms, boxes, signatures, page numbers, and small print.
+10. Preserve line breaks, numbering, bullet points, indentation, and hierarchical structure wherever possible.
+11. Maintain the original order of all content across multiple images.
+12. Produce the complete OCR output even if it exceeds 2,000 words.
+13. Ensure the output is as faithful to the original image(s) as possible.
+14. Output only the extracted text arranged in neat tables. Do not include any introduction, explanation, or additional commentary.
+15. If multiple images are uploaded, process every image completely and preserve their page order.
+16. Never omit any visible text, regardless of size, orientation, language, font, or formatting.
+
+The output must be a complete, faithful OCR transcription of the uploaded image(s), formatted neatly in tables while preserving the original content exactly. Directly export to pdf intold to put tamil.prononciation in red below and english in thick blue as it is and tamil meaning of it in another table and meaning of words seperatly in another table in thick red so correctly extract and put in table form i isad english words in tamil pronounciation and where ever the wnglishbqords used put tamil meaning of it all at another table side so fully with tables create below every english words put tamil prononouciation and the axh word meaning and total paragraph meaning in another extra table so do it and export to pdf correctly do this given take all and give exactly with tamil pronounciation below every english words and meaning and word meaning below as seperate table give correct extract given as it is and export to pdf extract what is exactly in image and export to pdf with all i said above extract the given and export to pdf corretly extract for the given image disregard past only look what I have given and export as promoted export directly tu o pdf
